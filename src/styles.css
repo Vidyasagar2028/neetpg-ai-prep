@@ -1,0 +1,14 @@
+:root { color-scheme: dark; font-family: Inter, system-ui, sans-serif; }
+body { margin: 0; background: #0b0f16; color: #e8edf7; }
+.container { max-width: 980px; margin: 0 auto; padding: 1rem; display: grid; gap: 1rem; }
+.panel { background: #121926; border: 1px solid #233049; border-radius: 14px; padding: 1rem; }
+.controls, .dashboard, .actions { display: grid; gap: .75rem; grid-template-columns: repeat(auto-fit, minmax(150px,1fr)); }
+button, select, input { background: #1a2436; color: #e8edf7; border: 1px solid #334869; border-radius: 10px; padding: .75rem; font-size: 1rem; }
+.options { display: grid; gap: .75rem; }
+.options button { text-align: left; }
+.correct { border-color: #16a34a; background: #12341f; }
+.wrong { border-color: #dc2626; background: #3b1111; }
+.explanation { font-size: 1rem; line-height: 1.5; background: #0f1522; padding: .75rem; border-radius: 10px; margin-top: .75rem; }
+h1 { font-size: clamp(1.5rem, 4vw, 2.2rem); margin: 0; }
+h2 { font-size: clamp(1.15rem, 3vw, 1.5rem); }
+@media (min-width: 768px) { .container { padding: 1.5rem; } }
